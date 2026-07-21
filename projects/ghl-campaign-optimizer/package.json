@@ -1,0 +1,17 @@
+{
+  "name": "ghl-campaign-optimizer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Daily AI optimizer for GoHighLevel email campaigns",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.112.0"
+  }
+}

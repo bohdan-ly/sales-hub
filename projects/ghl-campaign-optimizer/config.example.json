@@ -1,0 +1,20 @@
+{
+  "$note": "Copy to config.json (gitignored) and fill in real campaign IDs. config.json is per-deployment, not committed.",
+  "defaults": {
+    "guardrails": {
+      "maxChangesPerCampaignPerDay": 2,
+      "allowedChangeTypes": ["subject", "preheader", "send_time", "segment", "content_block"],
+      "quietHours": { "tz": "America/New_York", "start": "21:00", "end": "08:00" },
+      "minSampleSize": 500,
+      "holdoutPercent": 10
+    }
+  },
+  "campaigns": [
+    {
+      "campaignId": "REPLACE_ME",
+      "name": "Weekly newsletter",
+      "goal": "clicks",
+      "guardrails": {}
+    }
+  ]
+}

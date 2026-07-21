@@ -1,0 +1,12 @@
+{
+  "name": "ghl-campaign-optimizer",
+  "description": "Daily AI optimizer for GoHighLevel email campaigns — analyzes performance and applies guarded changes toward a campaign goal",
+  "runtime": "node",
+  "entry": "src/index.js",
+  "commands": {
+    "install": "npm install",
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "tags": ["ghl", "email", "optimization", "ai"]
+}

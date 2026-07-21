@@ -1,0 +1,38 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets & local environment — never commit
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+.claude
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+
+# Editors
+.idea/
+.vscode/
+*.swp
+
+# App-local output/scratch (apps write transient files here)
+projects/*/output/*
+projects/*/tmp/
+projects/*/state/
+projects/*/config.json
+projects/*/calls/*
+projects/app-template/
+projects/app-template-python

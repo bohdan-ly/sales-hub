@@ -1,0 +1,12 @@
+{
+  "$schema-note": "Hub-level configuration read by scripts/hub.mjs",
+  "projectsDir": "projects",
+  "knowledgeDir": "knowledge",
+  "templates": {
+    "node": "app-template",
+    "python": "app-template-python"
+  },
+  "defaults": {
+    "runtime": "node"
+  }
+}
